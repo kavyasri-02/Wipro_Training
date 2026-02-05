@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Date Picker Demo</title>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- jQuery UI -->
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+</head>
+<body style="font-family: Arial; padding: 20px;">
+
+  <h3>Appointment Date Selection</h3>
+
+  <label>Select Date:</label><br><br>
+  <input type="text" id="datePicker" placeholder="Click to select date">
+
+  <script>
+    $(document).ready(function () {
+      $("#datePicker").datepicker({
+        dateFormat: "dd-mm-yy",
+        minDate: 0,
+        changeMonth: true,
+        changeYear: true
+      });
+    });
+  </script>
+
+</body>
+</html>

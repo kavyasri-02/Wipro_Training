@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Society Event Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            width: 250px;
+        }
+
+        li {
+            padding: 8px;
+            border: 1px solid #ccc;
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+
+        li:hover {
+            background-color: #eee;
+        }
+
+        .selected {
+            background-color: #f0f0f0;
+            font-weight: bold;
+        }
+
+        #eventDetails {
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 300px;
+        }
+
+        button {
+            margin: 5px 0;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Society Event Registration</h2>
+
+    <ul id="eventList"></ul>
+
+    <div id="eventDetails">
+        <h3 id="eventTitle">Select an Event</h3>
+        <p id="eventDesc"></p>
+        <p>Participants: <span id="count">0</span></p>
+
+        <button id="registerBtn">Register</button>
+        <button id="unregisterBtn">Unregister</button>
+    </div>
+
+    <button id="addEventBtn">Add New Event</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
